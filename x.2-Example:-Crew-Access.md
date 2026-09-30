@@ -1,3 +1,4 @@
+```py
 """A starship crew run through published members (STEP-SPEC-10): five
 design patterns for access control and error control that need no
 security code of their own.
@@ -350,3 +351,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+```
