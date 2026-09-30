@@ -1,3 +1,5 @@
+```py
+
 """A drone fleet run through Pins (STEP-SPEC-9): four design patterns you
 can adopt when the thing you need to describe is a Tag itself.
 
@@ -245,3 +247,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+```
