@@ -2,6 +2,15 @@
 
 > Compose semantic layers on one stable object identity.
 
+Top is:
+> - clear before clever
+> - readable before dense
+> - explicit before magical
+> - semantically strong before syntactically fancy
+> - orthogonal before tangled
+> - contract-aware where obligations are real
+> - practical
+
 **TOP** is a programming paradigm: a Target keeps its identity while Tags
 add meaning, species, roles, backgrounds, capabilities, that cut across
 ordinary class hierarchies. Where traditional code asks *"what is this
