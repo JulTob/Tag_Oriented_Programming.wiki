@@ -1,6 +1,24 @@
 # Tag-Oriented Programming (TOP)™
-
 > Compose semantic layers on one stable object identity.
+
+---
+### Index
+
+| Prefix | What |
+|---|---| 
+| **0.** | The paradigm: the canon | 
+| **0.a** | Archive: frozen original texts, verbatim | 
+| **0.s** | The current Specification text, under review | 
+| **1.** | TopKit for Python, prescriptive 
+| **1.i** | TopKit implementation (not normative) | 
+| **2.** | for Ada |
+| **3.** | for Java |
+| **{n}** | one chapter per language Desk |
+| **x** | Examples | 
+| **p** | Process: how the project works | 
+| **r** | Records: drift register, open questions, reviews, sources | 
+
+
 
 Top is:
 > - clear before clever
