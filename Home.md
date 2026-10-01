@@ -1,5 +1,7 @@
 # Tag-Oriented Programming (TOP)™
-> Compose semantic layers on one stable object identity.
+> A syntax-first orientation for programming, with strong focus on contracts and verifiability
+
+Compose semantic layers on one stable object identity.
 
 ---
 ### Index
