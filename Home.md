@@ -18,6 +18,15 @@
 | **p** | Process: how the project works | 
 | **r** | Records: drift register, open questions, reviews, sources | 
 
+---
+<!-------
+* **📜 0. Rules**: the settled statements, numbered (for example `0.5-R3`).
+  These are locked.
+* **📚 Explanation**: plain teaching text and examples.
+* **📔 Consequences**: what follows from the rules, and the conflicts.
+* **📖 Ideas in flow**: open points. Only you write here; proposals come
+  through STEPs.
+---->
 
 
 Top is:
