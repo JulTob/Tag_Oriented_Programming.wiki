@@ -12,6 +12,7 @@ Compose semantic layers on one stable object identity.
 | **0.a** | Archive: frozen original texts, verbatim | 
 | **0.s** | The current Specification text, under review | 
 | **1.** | TopKit for Python, prescriptive 
+| **1.3** | [Presence: a name at an Agent](./1.3-TopKit:-Presence) |
 | **1.i** | TopKit implementation (not normative) | 
 | **2.** | for Ada |
 | **3.** | for Java |
