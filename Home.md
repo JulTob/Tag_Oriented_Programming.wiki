@@ -4,24 +4,6 @@
 Compose semantic layers on one stable object identity.
 
 ---
-### Index
-
-| Prefix | What |
-|---|---| 
-| **0.** | The paradigm: the canon | 
-| **0.a** | Archive: frozen original texts, verbatim | 
-| **0.s** | The current Specification text, under review | 
-| **1.** | TopKit for Python, prescriptive 
-| **1.3** | [Presence: a name at an Agent](./1.3-TopKit:-Presence) |
-| **1.i** | TopKit implementation (not normative) | 
-| **2.** | for Ada |
-| **3.** | for Java |
-| **{n}** | one chapter per language Desk |
-| **x** | Examples | 
-| **p** | Process: how the project works | 
-| **r** | Records: drift register, open questions, reviews, sources | 
-
----
 <!-------
 * **📜 0. Rules**: the settled statements, numbered (for example `0.5-R3`).
   These are locked.
@@ -720,3 +702,22 @@ Each decision has two or three options and my recommendation.
     *Recommendation:* confirm them in STEPs. Until then, the wiki quotes none
     of them as yours.
 --->
+
+---
+### Index
+
+| Prefix | What |
+|---|---| 
+| **0.** | The paradigm: the canon | 
+| **0.a** | Archive: frozen original texts, verbatim | 
+| **0.s** | The current Specification text, under review | 
+| **1.** | TopKit for Python, prescriptive 
+| **1.3** | [Presence: a name at an Agent](./1.3-TopKit:-Presence) |
+| **1.i** | TopKit implementation (not normative) | 
+| **2.** | for Ada |
+| **3.** | for Java |
+| **{n}** | one chapter per language Desk |
+| **x** | Examples | 
+| **p** | Process: how the project works | 
+| **r** | Records: drift register, open questions, reviews, sources | 
+
