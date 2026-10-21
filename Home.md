@@ -1,7 +1,13 @@
 # Tag-Oriented Programming (TOP)™
-> A syntax-first orientation for programming, with strong focus on contracts and verifiability
+> - A syntax-first orientation for programming
+> - Strong focus on contracts and verifiability
 
+$$
+\color{gold}
+\text{
 Compose semantic layers on one stable object identity.
+}
+$$
 
 ---
 <!-------
@@ -20,14 +26,21 @@ Top is:
 > - explicit before magical
 > - semantically strong before syntactically fancy
 > - orthogonal before tangled
-> - contract-aware where obligations are real
+> - contract-aware, with real obligations
 > - practical
 
+
+
 **TOP** is a programming paradigm: a Target keeps its identity while Tags
-add meaning, species, roles, backgrounds, capabilities, that cut across
-ordinary class hierarchies. Where traditional code asks *"what is this
+add meaning, roles, and capabilities, that cut across
+ordinary class hierarchies. 
+
+Where traditional code asks *"what is this
 object?"*, TOP asks *"what is this object for, here?"*, and lets the answer
-grow. The inspiration is tabletop character creation: species, class,
+grow and evolve as the program develops. 
+
+
+A core inspiration is tabletop character creation. There, species, class,
 background and feats are independent choices, and the character sheet is
 what they compose.
 
@@ -36,12 +49,24 @@ from TopKit import Tag, Record, Action, Underlay, Pre
 
 class Character:
     def __init__(self, name, level):
-        self.name, self.level = name, level
+        self.name  = name
+        self.level = level
+
+
 
 class Elf(Tag):
+    #-- Elf is a Tag that provides context to a Character object. --#
+    
+    #-- Elfs are known for their mastery of the Light spell. 
+    #--- All members of the Elf species know it, 
+    #--- so we can add it to their list of known spells
     @Record
-    def spells(agent, stored):                 # piles up with other Tags
-        return (stored or []) + ["Light"]
+    def spells(agent, known_spells):                 
+        #-- piles up with other Tags
+        return (known_spells or []) + ["Light"]
+
+
+
 
 class Wizard(Tag):
     @Pre
@@ -49,8 +74,8 @@ class Wizard(Tag):
         return agent.level >= 1
 
     @Record
-    def spells(agent, stored):
-        return (stored or []) + ["Magic Missile"]
+    def spells(agent, known_spells):
+        return (known_spells or []) + ["Magic Blast"]
 
     def Attack(agent):
         return f"{agent.name} casts {agent.spells[-1]}"
