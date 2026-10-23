@@ -46,7 +46,7 @@ what they compose.
 
 ```mermaid
 
-flowchart LR
+flowchart TD
     subgraph Character_Object
       ari["Ari"]
       name(["Name"])
