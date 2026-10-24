@@ -808,15 +808,9 @@ of its own Form. A Shape of a Pin is a Pin, and one Form is all Pins or
 no Pins: mixing them is a Declaration Failure. Fields therefore never mix
 Agents and Tags.
 
-**The receiver rule** (§1.1). The first parameter of a Pin's Agent-scope
-member is the pinned Tag; write it `tag`. A Pin's Record lands as a
-Report of the pinned Tag: one value, held on the Tag, inherited by its
-Shapes, and readable through the `inherited` seat of a Shape's own Report
-(§1.4). A Pin's Action lands as an Operation: read from the pinned Tag or
-any of its Shapes, it receives the Tag it was read from, as an Operation
-does. Membership does not inherit: `War_Caster in Rare` is False until
-`Rare(War_Caster)`. Nothing a Pin lands is ever projected onto the Tag's
-Agents. A Pin's own Operations and Reports stay on the Pin.
+**The receiver rule (§1.1).** A Pin’s Record builder receives the targeted Tag and supplies a Report value held on that Tag. A Pin’s Action becomes an Operation, receiving the Tag from which it is read. These Reports and Operations follow the target Tag’s ordinary inheritance and publication rules. Pin membership does not inherit: a Shape does not acquire a Pin merely because its Base carries it. The Pin’s own Reports and Operations remain on the Pin.
+
+A Pin’s Preconditions and Postconditions contribute to the target Tag’s declarations of conditions for its Agents. Their receiver is the Agent being checked. The Tag receives the declaration; the Agent is subject to the condition.
 
 **Patching, with collision control.** The pinned Tag's own Tag-scope
 declarations are host members to a Pin, as a host method is to an
