@@ -812,26 +812,7 @@ Agents and Tags.
 
 A Pin’s Preconditions and Postconditions contribute to the target Tag’s declarations of conditions for its Agents. Their receiver is the Agent being checked. The Tag receives the declaration; the Agent is subject to the condition.
 
-**Patching, with collision control.** The pinned Tag's own Tag-scope
-declarations are host members to a Pin, as a host method is to an
-Action. A Pin Action over the Tag's own Operation replaces it silently
-with the Operation as its Underlay, so `def Control(tag, underlay, ...)`
-can call the engine it patches; every Agent that reaches the Operation
-through the Tag is actualized at once, because an Operation is looked up
-on the Tag at call time. A Pin Record over the Tag's own Report receives
-the Report's value in the stored seat. A failed pinning rolls the
-declaration back; a Ripped Pin leaves the patch, sticky, and a Pin's
-`@Rip` teardown that declares a second seat receives the Tag's
-**original declarations** under the patched names, so un-patching is one
-line: `def Unpatch(tag, original): tag.Control = original.Control`. A Pin
-member
-named like something the Tag declares in **Agent scope** or as a
-**protocol**, itself or in a Base, is refused at the gate: on a class the
-scopes share one dictionary, and the write would silently remove the
-declaration from every future Agent's contract. So is a name every Tag
-answers through its metaclass. Names another Pin landed follow the
-Overlay laws of §1.2 and §1.3.
-
+Pin-supplied Reports and Operations must not overwrite the target Tag’s Agent declarations or protocols. Preconditions and Postconditions contributed through a Pin compose with the target Tag’s condition declarations under the ordinary condition-composition rules. They are conditions for Agents, not values or promises belonging to the Tag. Structural names reserved by TOP remain protected.
 **Publication on a Tag.** `@Secret` on a Pin's Record or Action makes it
 Pin-private state on the Tag: held in the Tag's state, resolved only
 while the Tag's own protocols or pinned Operations run, an Attribute
@@ -857,24 +838,12 @@ Field, a gate, a promise, a Rip that is an act, and a history
 `isinstance` remembers. A Tag says what something *is*; a Record says
 what it *has* right now.
 
-**Seats already taken.** `bool(Wizard)` remains "is anyone a sound
-Wizard" (§0.8); a pinned Tag's own promises are read from the Pin's side,
-`Wizard in ~Rare`, `Contract.Display(Wizard)`, `f"{Wizard:contract}"`.
-`f"{Wizard:pins}"` names its Pins. `Wizard.Rare` is the Pin-bound view
-by name, on the same miss-path rule as `charlie.Wizard`.
+**Inspecting Pins and contracts.** A Tag’s Pins describe the classifications applied to that Tag. An Agent’s contract describes the conditions governing that Agent. `f"{Wizard:pins}"` lists the Pins carried by `Wizard`; `Contract.Display(agent)` and `f"{agent:contract}"` inspect an Agent’s contract. Applying a Pin does not create a contract belonging to the targeted Tag.
 
-**Contracts, Imprints, Rip.** A Pin's Preconditions gate the pinning and
-receive the Tag; a failed gate leaves the Tag exactly as it was, its
-metaclass included. Postconditions are checked once per pinning and
-re-checked at later pinning boundaries of that Tag; a broken promise
-leaves the Tag pinned and defective (§2.5). Imprints run after commit.
-`del Rare[Wizard]` runs the Pin's Rip protocols; landed values and
-Operations stay, sticky, and `isinstance(Wizard, Rare)` stays True.
-Pinning again after a Rip is a fresh pinning (§0.7).
 
-A Pin does not alter the pinned Tag's own gate over its Agents. A Tag
-that should refuse new members while Deprecated writes that as its own
-Precondition, reading its Pins.
+**Conditions contributed through Pins.** A Pin can add to the conditions a Tag declares for its Agents. Its Preconditions participate in the target Tag’s admission requirements; its Postconditions contribute to the contracts of that Tag’s Agents. These conditions are evaluated on the relevant Agent under the ordinary condition rules.
+
+A failed condition concerns the Agent being checked. It does not make the Tag defective. Protocols concerned with applying or removing a Pin may operate on the targeted Tag, but receiving a Tag in a lifecycle callback does not give that Tag an Agent contract.
 
 ---
 
