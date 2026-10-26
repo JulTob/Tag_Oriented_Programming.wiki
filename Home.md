@@ -45,26 +45,29 @@ background and feats are independent choices, and the character sheet is
 what they compose.
 
 ```mermaid
-
-flowchart TD
-    subgraph Character_Object
-      ari["Ari"]
+---
+title: Ari the Hero
+---
+swimlane-beta TD
+    subgraph Character
+      Character_Object(("Character Object"))
       name(["Name"])
       rng(["RNG"])
+      Character_Object ---- name & rng
       end
-    name ---o ari
-    rng ---o ari
+    name 
+    rng 
 
-    subgraph Elf_Tag
+    subgraph Elf Tag
       elf{{"Elf"}}
       magic(["Elven Magic"])
       elven(["Elven Language"])
       end
 
-    ari <--- elf
+    Character_Object <---o elf
     elf --- magic
     elf === elven
-    ari o--- magic
+
     
 
 
